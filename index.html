@@ -1,0 +1,94 @@
+# Aplikasi-sel-Volta-baterai-dan-aki-
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Sel Volta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SEL VOLTA</h1>
+    <p>Aplikasi Pembelajaran Kimia: Baterai dan Aki</p>
+</header>
+
+<nav>
+    <a href="#home">Beranda</a>
+    <a href="#baterai">Baterai</a>
+    <a href="#aki">Aki</a>
+    <a href="#kuis">Kuis</a>
+</nav>
+
+<section id="home" class="container">
+    <h2>Pengertian Sel Volta</h2>
+    <p>
+        Sel Volta adalah sel elektrokimia yang mengubah
+        energi kimia menjadi energi listrik melalui
+        reaksi redoks spontan.
+    </p>
+    <p>
+        Contoh penerapan sel Volta dalam kehidupan
+        sehari-hari adalah baterai dan aki.
+    </p>
+</section>
+
+<section id="baterai" class="container">
+    <h2>Baterai</h2>
+    <p>
+        Baterai merupakan sumber energi listrik
+        yang berasal dari reaksi kimia.
+    </p>
+
+    <h3>Komponen baterai kering:</h3>
+    <ul>
+        <li>Anoda: Seng (Zn)</li>
+        <li>Katoda: Karbon dan MnO₂</li>
+        <li>Elektrolit: Pasta elektrolit</li>
+    </ul>
+
+    <h3>Reaksi anoda:</h3>
+    <p>Zn → Zn²⁺ + 2e⁻</p>
+</section>
+
+<section id="aki" class="container">
+    <h2>Aki</h2>
+    <p>
+        Aki merupakan baterai sekunder yang dapat
+        diisi ulang dan banyak digunakan pada kendaraan.
+    </p>
+
+    <h3>Komponen aki:</h3>
+    <ul>
+        <li>Anoda: Timbal (Pb)</li>
+        <li>Katoda: Timbal dioksida (PbO₂)</li>
+        <li>Elektrolit: Asam sulfat (H₂SO₄)</li>
+    </ul>
+
+    <h3>Reaksi saat aki digunakan:</h3>
+    <p>
+        Pb + PbO₂ + 2H₂SO₄ →
+        2PbSO₄ + 2H₂O
+    </p>
+</section>
+
+<section id="kuis" class="container">
+    <h2>Kuis Sel Volta</h2>
+
+    <p>Apa fungsi anoda dalam sel Volta?</p>
+
+    <button onclick="periksa(1)">Tempat oksidasi</button>
+    <button onclick="periksa(2)">Tempat reduksi</button>
+
+    <h3 id="hasil"></h3>
+</section>
+
+<footer>
+    <p>Media Pembelajaran Kimia | Sel Volta</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
